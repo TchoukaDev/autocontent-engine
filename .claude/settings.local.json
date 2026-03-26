@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__n8n-mcp__n8n_health_check",
+      "mcp__n8n-mcp__n8n_list_workflows",
+      "WebFetch(domain:www.infomaniak.com)",
+      "WebFetch(domain:developer.infomaniak.com)",
+      "WebSearch",
+      "Bash(curl:*)",
+      "Bash(python -m json.tool)",
+      "mcp__n8n-mcp__n8n_update_partial_workflow",
+      "Bash(npx shadcn@latest init --defaults -y)"
+    ]
+  }
+}
